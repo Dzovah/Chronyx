@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.Hourly" parent="Theme.MaterialComponents.DayNight">
+    <style name="Theme.chronyx" parent="Theme.MaterialComponents.DayNight">
 
         <item name="colorAccent">@color/light_brand_primary</item>
 

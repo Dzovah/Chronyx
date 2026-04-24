@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">HRLY</string>
-    <string name="title_main">HRLY Settings</string>
-    <string name="enable_hourly_chime">Enable Hourly Chime</string>
-    <string name="enable_hourly_chime_description">Play a tone every hour</string>
+    <string name="app_name">chronyx</string>
+    <string name="title_main">chronyx Settings</string>
+    <string name="enable_chronyx_chime">Enable chronyx Chime</string>
+    <string name="enable_chronyx_chime_description">Play a tone every hour</string>
     <string name="enable_passive_aod">Enable Passive AOD (Beta)</string>
     <string name="enable_passive_aod_description">Display visual when tone notification runs. This feature is still experimental and may not work.</string>
     <string name="debug_menu">DEBUG MENU</string>
@@ -33,8 +33,11 @@
     <!-- Notification Shade Actions -->
     <string name="action_suspend">Pause</string>
     <string name="action_resume">Resume</string>
-    <string name="status_suspended">HRLY Suspended</string>
+    <string name="status_suspended">chronyx Suspended</string>
     <string name="status_suspended_description">Chimes are pause until you resume the service.</string>
-    <string name="status_active">HRLY Active</string>
+    <string name="status_active">chronyx Active</string>
+    <string name="about_description">chronyx is a minimalist hourly chime application designed to support time awareness without the need for frequent screen checks.</string>
+    <string name="about_tribute">This application is based on the original HRLY project by Ltrademark. Attribution is respectfully maintained.</string>
+    <string name="about_version_text">Version %1$s\n© Chronyx Contributors\nBased on HRLY by Ltrademark</string>
 
 </resources>

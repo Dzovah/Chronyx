@@ -1,52 +1,45 @@
-<p align="center">
-  <img src="./app/src/main/res/drawable/appicon_round.png" width="200" alt="HRLY App Icon">
-</p>
-
-<h1 align="center">HRLY</h1>
-<p align="center">HRLY (Hourly) is a minimalist hourly chime app designed to help you keep track of time without constantly checking your phone. It uses a simple system of long and short tones to signify the hour, running quietly in the background.</p>
+<h1 align="center">chronyx</h1>
+<p align="center">chronyx is a minimalist hourly chime application designed to provide reliable time awareness with minimal visual interruption.</p>
 
 ---
 
+## Tribute and Attribution
+
+chronyx originated as a fork of [HRLY by ltrademark](https://github.com/ltrademark/HRLY).  
+This project acknowledges and appreciates the original creator's foundational concept, implementation, and open-source contribution.
+
+While this repository is being developed into a substantially expanded and independent implementation, attribution to the original work remains an integral part of its history.
+
 ## Installation
 
-[<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png"
-    alt="Get it on GitHub"
-    height="80">](https://github.com/ltrademark/HRLY/releases)
-[<img src="https://f-droid.org/badge/get-it-on.svg"
-    alt="Get it on F-Droid"
-    height="80">](https://f-droid.org/packages/com.ltrademark.hourly/)
+[Get the latest release on GitHub](https://github.com/dzovah/chronyx/releases)
 
-## How It Works
+## Operation
 
-The app uses a combination of two sounds to represent the time:
+The application uses a combination of two tones to represent the hour:
 | Tone Length | Time | 
 | --- | --- |
 | Short | 1 Hour |
 | Long | 5 Hours |
 
-These tones compound to announce the current hour. For example, 7:00 will be announced with one long tone and two short tones.
+These tones combine to indicate the current hour. For example, 7:00 is represented by one long tone and two short tones.
 
 ## Features
 
-*   **Simple Time System:** Easily learn the time-telling system.
-*   **Customizable Sounds:** Use your own audio files for both the short and long tones.
-*   **Notification Controls:** Skip the next chime or stop the service directly from the notification.
-*   **Background Service:** Runs efficiently in the background to chime on the hour.
-*   **Optional Visual Pulse:** An optional visual pulse can accompany the chime on the lock screen. (Still working out some kinks)
-*   **User Control:** Easily enable or disable the main chime service, visuals, and custom sounds.
-*   **Minimalist Design:** A clean, no-frills interface.
-*   **Open Source:** A "View Source" button provides a quick link to the project's GitHub page.
+*   **Simple Time Signaling:** Uses a straightforward and learnable tone-based time system.
+*   **Customizable Audio:** Supports custom audio files for both short and long tones.
+*   **Notification Actions:** Allows users to pause the next chime or stop the service directly from the notification.
+*   **Background Operation:** Runs efficiently in the background and announces the hour automatically.
+*   **Optional Visual Pulse:** Can display a lock-screen visual pulse with each chime event.
+*   **User Controls:** Provides clear controls to enable or disable core service features.
+*   **Minimalist Interface:** Maintains a clean and focused interface with limited visual noise.
+*   **Open Source Access:** Includes a "View Source" action linking directly to the project repository.
 
-## Screenshots
+## Project Direction
 
-| | | |
-| -- | -- | -- |
-| <img alt="1" src="https://github.com/user-attachments/assets/fcd0a0a0-750a-4b5c-8fd9-a845e17e7500" /> | <img alt="2" src="https://github.com/user-attachments/assets/9e941aff-3085-4c0c-8ebd-b6f2ffe52df3" /> | <img alt="3" src="https://github.com/user-attachments/assets/42f1595c-731b-46be-8715-28a3195e396b" /> |
-| <img alt="4" src="https://github.com/user-attachments/assets/a8b14bca-910c-4dca-b691-89cbbaa38670" /> | <img alt="5" src="https://github.com/user-attachments/assets/e9383a17-70e0-4372-bd3b-bce5179f29d2" /> | <img alt="6" src="https://github.com/user-attachments/assets/cd3be9c5-e2f8-4105-a1ff-a13cfda4de69" /> |
-
----
+chronyx is under active development and will continue to diverge from the upstream fork through functional enhancements, interface refinements, and architectural improvements aligned with this project's objectives.
 
 <div align="center">
-  <p>2025 &copy; Ltrademark&reg;. All Rights Reserved.</p>
+  <p>Built upon the original HRLY foundation by Ltrademark.</p>
   <p>Distributed under the MIT License. See <a href="./LICENSE">LICENSE</a> for more information.</p>
 </div>

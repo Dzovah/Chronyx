@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.ltrademark.hourly"
+    namespace = "com.dzovah.chronyx"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.ltrademark.hourly"
+        applicationId = "com.dzovah.chronyx"
         minSdk = 26
         targetSdk = 36
         versionCode = 4

@@ -46,14 +46,14 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="@string/enable_hourly_chime"
+                            android:text="@string/enable_chronyx_chime"
                             android:textSize="18sp"
                             android:textColor="?android:textColor"/>
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="@string/enable_hourly_chime_description"
+                            android:text="@string/enable_chronyx_chime_description"
                             android:textSize="14sp"
                             android:textColor="?android:textColorSecondary"/>
                     </LinearLayout>
@@ -62,7 +62,7 @@
                         android:id="@+id/switchService"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:contentDescription="@string/enable_hourly_chime" />
+                        android:contentDescription="@string/enable_chronyx_chime" />
                 </LinearLayout>
 
                 <LinearLayout

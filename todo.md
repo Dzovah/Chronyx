@@ -1,4 +1,4 @@
-# HRLY To-Do List
+# chronyx To-Do List
 
 ## Current
 - [ ] Add Widget Visual
